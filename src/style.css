@@ -127,3 +127,8 @@ button:active { background: #1B442B; }
 }
 
 footer { margin-top: 14px; font-size: 9px; }
+#qv-body { white-space: normal; }
+.qv-head, .qv-foot { white-space: pre; overflow: hidden; font-size: 11px; }
+.qv-main { display: flex; gap: 12px; margin: 6px 0; }
+.qv-menu { flex: 0 0 56px; white-space: pre-wrap; border-right: 1px solid var(--line); padding-right: 10px; }
+.qv-content { flex: 1; white-space: pre-wrap; min-width: 0; }

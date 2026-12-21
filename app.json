@@ -1,11 +1,11 @@
 {
   "name": "Even HUD 555",
-  "version": "2.0.0",
+  "version": "2.8.1",
   "edition": "202601",
   "min_sdk_version": "0.0.16",
   "package_id": "com.nickwu.hud555",
   "entrypoint": "index.html",
-  "description": "Personal G2 Dashboard: SRS Vocabulary, Taiwan ETF and Taiwan News",
+  "description": "Pip-Boy HUD: favorite/BBC vocab carousel with offline sanoTTS heart TTS with eSpeak fallback, quiz, today, tech news, weather, tools",
   "supported_languages": [
     "en",
     "zh"
@@ -13,7 +13,19 @@
   "permissions": [
     {
       "name": "network",
-      "desc": "Fetch live ETF quotes and RSS news feeds"
+      "desc": "Fetch ETF quotes, news, weather and translation",
+      "whitelist": [
+        "https://mis.twse.com.tw",
+        "https://api.finmindtrade.com",
+        "https://api.rss2json.com",
+        "https://api.open-meteo.com",
+        "https://translate.googleapis.com",
+        "https://api.mymemory.translated.net"
+      ]
+    },
+    {
+      "name": "location",
+      "desc": "Weather for current location"
     }
   ]
 }

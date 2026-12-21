@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#050A08">
-  <title>EVEN HUD 555 V1.4.0</title>
+  <title>EVEN HUD 555 V2.8.1</title>
 </head>
 <body>
   <div id="app">
@@ -13,7 +13,7 @@
         <div class="brand">EVEN HUD <span>555</span></div>
         <div class="sub">PERSONAL GLASS DASHBOARD</div>
       </div>
-      <div class="version">V1.4.0</div>
+      <div class="version">V2.8.1</div>
     </header>
 
     <main>
@@ -30,7 +30,7 @@
         <div class="sim-controls">
           <button id="btn-prev" type="button">上一個 (上滑)</button>
           <button id="btn-next" type="button">下一個 / 刷新 (單擊)</button>
-          <button id="btn-page" type="button">切換頁面 (雙擊)</button>
+          <button id="btn-page" type="button">返回選單 (雙擊)</button>
         </div>
       </section>
 
@@ -49,6 +49,25 @@
             <option value="15000" selected>15 秒</option>
             <option value="30000">30 秒</option>
           </select>
+        </div>
+        <div class="setting-row">
+          <label>隨機單字數量</label>
+          <select id="cfg-random-count">
+            <option value="30" selected>30 個</option>
+            <option value="40">40 個</option>
+            <option value="50">50 個</option>
+          </select>
+        </div>
+        <div class="setting-row">
+          <label>換卡自動發音（單字加例句）</label>
+          <select id="cfg-tts">
+            <option value="1" selected>開</option>
+            <option value="0">關</option>
+          </select>
+        </div>
+        <div class="setting-row">
+          <label id="tts-status">TTS 狀態：待啟用（先點右邊按鈕解鎖）</label>
+          <button id="btn-tts-test" type="button">測試發音</button>
         </div>
         <div class="setting-row">
           <label>ETF 報價更新週期</label>
@@ -86,6 +105,10 @@
           <input type="text" id="cfg-twse-url" spellcheck="false">
         </div>
         <div class="input-group">
+          <label class="field-label">單字清單 JSON URL（公開連結，免 token，開啟自動抓；留空用內嵌清單）</label>
+          <input type="text" id="cfg-vocab-feed-url" spellcheck="false" placeholder="https://.../vocab-feed.json">
+        </div>
+        <div class="input-group">
           <label class="field-label">即時新聞 RSS/API</label>
           <input type="text" id="cfg-news-url" spellcheck="false">
         </div>
@@ -99,9 +122,9 @@
       <section class="panel">
         <div class="panel-head">
           <span>03 / 自訂單字管理</span>
-          <span id="vocab-msg" class="status">支援 CSV / JSON</span>
+          <span id="vocab-msg" class="status">支援 CSV / JSON，匯入後優先輪播</span>
         </div>
-        <textarea id="vocab-input" rows="3" placeholder="每行一筆：單字,詞性,中文,&quot;英文例句&quot;"></textarea>
+        <textarea id="vocab-input" rows="3" placeholder="JSON 陣列：[{&quot;word&quot;:&quot;take in&quot;,&quot;pos&quot;:&quot;phr.&quot;,&quot;zh&quot;:&quot;理解&quot;,&quot;example&quot;:&quot;...&quot;,&quot;exampleZh&quot;:&quot;...&quot;,&quot;source&quot;:&quot;favorite&quot;}]，或每行 CSV：單字,詞性,中文,&quot;英文例句&quot;,&quot;例句翻譯&quot;"></textarea>
         <div class="import-actions">
           <button id="btn-import-vocab" type="button">匯入單字</button>
           <button id="btn-export-vocab" class="btn-sub" type="button">匯出單字</button>
@@ -124,7 +147,7 @@
     </main>
 
     <footer>
-      <span>G2 手勢：單擊換筆/刷新 ｜ 雙擊換頁 (單字 ⇄ ETF ⇄ 新聞) ｜ 滑動導覽</span>
+      <span>G2 手勢：滑動切選單/翻頁 ｜ 單擊進入/確認 ｜ 頁面雙擊返回選單 ｜ 選單雙擊跳出</span>
     </footer>
   </div>
 

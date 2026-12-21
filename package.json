@@ -8,7 +8,8 @@
     "dev": "vite --host 0.0.0.0"
   },
   "dependencies": {
-    "@evenrealities/even_hub_sdk": "latest"
+    "@evenrealities/even_hub_sdk": "latest",
+    "mespeak": "^2.0.2"
   },
   "devDependencies": {
     "@evenrealities/evenhub-cli": "latest",
