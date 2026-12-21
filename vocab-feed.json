@@ -1,116 +1,436 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "items": [
     {
+      "word": "Where are you from?",
+      "pos": "phr.",
+      "zh": "你來自哪裡",
+      "example": "I am from Taiwan.",
+      "exampleZh": "",
+      "source": "favorite"
+    },
+    {
       "word": "hot-desking",
-      "pos": "n.",
+      "pos": "",
       "zh": "彈性座位制",
       "example": "We use hot-desking in our office.",
-      "exampleZh": "我們辦公室用彈性座位制。",
+      "exampleZh": "",
       "source": "favorite"
     },
     {
       "word": "ever since",
       "pos": "phr.",
-      "zh": "自從那時起一直",
-      "example": "I have lived here ever since 2020.",
-      "exampleZh": "我從 2020 年起一直住在這裡。",
+      "zh": "自從…以來",
+      "example": "I have lived here ever since.",
+      "exampleZh": "",
+      "source": "favorite"
+    },
+    {
+      "word": "capsule hotel",
+      "pos": "phr.",
+      "zh": "膠囊旅館",
+      "example": "I slept in a capsule hotel.",
+      "exampleZh": "",
+      "source": "favorite"
+    },
+    {
+      "word": "claustrophobic",
+      "pos": "",
+      "zh": "幽閉恐懼的",
+      "example": "Small rooms make me claustrophobic.",
+      "exampleZh": "",
       "source": "favorite"
     },
     {
       "word": "on a temporary basis",
       "pos": "phr.",
       "zh": "暫時地",
-      "example": "I am working here on a temporary basis.",
-      "exampleZh": "我在這裡暫時工作。",
+      "example": "I work here on a temporary basis.",
+      "exampleZh": "",
       "source": "favorite"
     },
     {
-      "word": "capsule hotel",
-      "pos": "n.",
-      "zh": "膠囊旅館",
-      "example": "I stayed in a capsule hotel in Japan.",
-      "exampleZh": "我在日本住過膠囊旅館。",
-      "source": "favorite"
-    },
-    {
-      "word": "claustrophobic",
-      "pos": "adj.",
-      "zh": "有幽閉恐懼的",
-      "example": "I feel claustrophobic in small rooms.",
-      "exampleZh": "我在小房間裡會覺得幽閉恐懼。",
-      "source": "favorite"
-    },
-    {
-      "word": "Where are you from",
+      "word": "take a step back",
       "pos": "phr.",
-      "zh": "你來自哪裡",
-      "example": "Where are you from? I am from Taiwan.",
-      "exampleZh": "你來自哪裡？我來自台灣。",
-      "source": "favorite"
+      "zh": "退一步，冷靜想一想",
+      "example": "Let's take a step back and think.",
+      "exampleZh": "",
+      "source": "bbc"
     },
     {
-      "word": "catch forty winks",
+      "word": "look at the bigger picture",
       "pos": "phr.",
-      "zh": "小睡一下",
-      "example": "I caught forty winks after lunch.",
-      "exampleZh": "我午餐後小睡了一下。",
+      "zh": "看整體情況，不只看細節",
+      "example": "Try to look at the bigger picture.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "take a nap",
+      "word": "processed food",
       "pos": "phr.",
-      "zh": "小睡、打盹",
-      "example": "I take a nap on Sunday afternoon.",
-      "exampleZh": "我星期天下午會小睡一下。",
+      "zh": "加工食品",
+      "example": "I try to eat less processed food.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "take in",
+      "word": "dairy products",
       "pos": "phr.",
-      "zh": "理解、吸收（資訊）",
-      "example": "It is hard to take in new information when I am tired.",
-      "exampleZh": "我累的時候，很難吸收新資訊。",
+      "zh": "乳製品",
+      "example": "Cheese and butter are dairy products.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "sleep on it",
+      "word": "premature",
+      "pos": "",
+      "zh": "過早的；提早發生的",
+      "example": "Too much salt can cause premature health problems.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "intake",
+      "pos": "",
+      "zh": "攝取量",
+      "example": "My daily salt intake is too high.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "nomads",
+      "pos": "",
+      "zh": "遊牧民族；到處遷移的人",
+      "example": "Nomads travel from place to place.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "preserve (food)",
       "pos": "phr.",
-      "zh": "考慮一晚再做決定",
-      "example": "Let me sleep on it and tell you tomorrow.",
-      "exampleZh": "讓我考慮一晚，明天再告訴你。",
+      "zh": "保存食物，避免腐壞",
+      "example": "Salt can preserve food.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "deprivation",
-      "pos": "n.",
-      "zh": "缺乏、不足",
-      "example": "Sleep deprivation makes me tired at work.",
-      "exampleZh": "睡眠不足讓我工作時很累。",
+      "word": "20 minutes flat",
+      "pos": "phr.",
+      "zh": "整整 20 分鐘（強調很快就完成）",
+      "example": "I can cook dinner in 20 minutes flat.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "fight-or-flight response",
-      "pos": "n.",
-      "zh": "戰或逃反應",
-      "example": "Stress can start the fight-or-flight response.",
-      "exampleZh": "壓力會啟動戰或逃反應。",
+      "word": "sharp",
+      "pos": "",
+      "zh": "敏銳、反應快",
+      "example": "I feel sharp after a good sleep.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "knock-on effect",
-      "pos": "n.",
-      "zh": "連鎖效應、間接影響",
-      "example": "Lack of sleep has a knock-on effect on my work.",
-      "exampleZh": "睡眠不足會連帶影響我的工作。",
+      "word": "batch cook",
+      "pos": "phr.",
+      "zh": "一次煮大量食物，留著之後吃",
+      "example": "I batch cook chicken on Sunday.",
+      "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "concentrate",
-      "pos": "v.",
-      "zh": "專心、集中注意力",
-      "example": "I cannot concentrate in a noisy room.",
-      "exampleZh": "在吵鬧的房間裡我無法專心。",
+      "word": "sugar rush",
+      "pos": "phr.",
+      "zh": "吃糖後突然興奮、精力旺盛的感覺",
+      "example": "I get a sugar rush after drinking cola.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "nutrients",
+      "pos": "",
+      "zh": "營養素",
+      "example": "Vegetables have many nutrients.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "boost",
+      "pos": "",
+      "zh": "提升、增強",
+      "example": "Exercise can boost my energy.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "balanced diet",
+      "pos": "phr.",
+      "zh": "均衡飲食",
+      "example": "I try to eat a balanced diet every day.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "go low",
+      "pos": "phr.",
+      "zh": "某樣東西剩很少、攝取太少",
+      "example": "We are going low on rice at home.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "sedentary",
+      "pos": "",
+      "zh": "久坐的、很少活動的",
+      "example": "My job is sedentary, so I walk at lunch.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "New Year's resolution",
+      "pos": "phr.",
+      "zh": "新年新希望、新年決心",
+      "example": "I made a New Year's resolution to exercise more.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "structured exercise",
+      "pos": "phr.",
+      "zh": "有計畫的運動，例如健身課或游泳",
+      "example": "Swimming once a week is my structured exercise.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "out of shape",
+      "pos": "phr.",
+      "zh": "體能變差、身材走樣",
+      "example": "I feel out of shape after the holiday.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "(more) bang for your buck",
+      "pos": "phr.",
+      "zh": "用同樣的力氣，得到更好的效果",
+      "example": "Walking faster gives you more bang for your buck.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "push yourself",
+      "pos": "phr.",
+      "zh": "逼自己更努力、更用力",
+      "example": "Push yourself a little when you walk.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "trade-off",
+      "pos": "",
+      "zh": "取捨；有得有失的情況",
+      "example": "It is a trade-off: harder exercise, but less time.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "easy win",
+      "pos": "phr.",
+      "zh": "輕鬆做到、又有好處的事",
+      "example": "Using the stairs is an easy win.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "you can’t beat that",
+      "pos": "phr.",
+      "zh": "那是最好的，找不到更好的了",
+      "example": "You can’t beat a cup of coffee in the morning.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "snowball effect",
+      "pos": "phr.",
+      "zh": "滾雪球效應",
+      "example": "One small mistake can have a snowball effect at work.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "crisps",
+      "pos": "",
+      "zh": "洋芋片（英國說法）",
+      "example": "I bought a packet of crisps for the trip.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "personal preference",
+      "pos": "phr.",
+      "zh": "個人喜好",
+      "example": "It’s a personal preference. I like tea more than coffee.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "flavour",
+      "pos": "",
+      "zh": "口味；味道",
+      "example": "What flavour do you want, cheese or seaweed?",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "guacamole",
+      "pos": "",
+      "zh": "酪梨醬（酪梨泥加萊姆汁和鹽）",
+      "example": "I like tortilla chips with guacamole.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "part and parcel",
+      "pos": "phr.",
+      "zh": "不可或缺的一部分",
+      "example": "Meetings are part and parcel of my job.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "go-to",
+      "pos": "",
+      "zh": "首選的；每次都靠它的",
+      "example": "This is my go-to app for taking notes.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "innovative",
+      "pos": "",
+      "zh": "創新的；新穎原創的",
+      "example": "It was an innovative idea.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "spread like wildfire",
+      "pos": "phr.",
+      "zh": "迅速傳播開來",
+      "example": "The video spread like wildfire online.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "signature",
+      "pos": "",
+      "zh": "招牌的；最具代表性的",
+      "example": "This is the shop's signature drink.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "chewy",
+      "pos": "",
+      "zh": "有嚼勁的；QQ 的",
+      "example": "The pearls are soft and chewy.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "pearl milk tea",
+      "pos": "phr.",
+      "zh": "珍珠奶茶",
+      "example": "I drink pearl milk tea every week.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "tapioca",
+      "pos": "",
+      "zh": "木薯粉（做珍珠的原料）",
+      "example": "The balls are made from tapioca.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "miracle",
+      "pos": "",
+      "zh": "奇蹟",
+      "example": "It was a small miracle.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "cuppa",
+      "pos": "",
+      "zh": "一杯茶（英式口語）",
+      "example": "Let's have a cuppa after lunch.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "ultimately",
+      "pos": "",
+      "zh": "最後；最終",
+      "example": "Ultimately, we decided to cook at home.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "a pain",
+      "pos": "phr.",
+      "zh": "很麻煩的事",
+      "example": "Chopping onions can be a pain.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "afford",
+      "pos": "",
+      "zh": "負擔得起",
+      "example": "I can't afford to eat out every day.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "bags of (something)",
+      "pos": "phr.",
+      "zh": "很多",
+      "example": "We have bags of time this weekend.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "a classic",
+      "pos": "phr.",
+      "zh": "經典之作",
+      "example": "This song is a classic.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "on a budget",
+      "pos": "phr.",
+      "zh": "在有限預算內",
+      "example": "We cook healthy meals on a budget.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "tackle",
+      "pos": "",
+      "zh": "處理、著手解決",
+      "example": "Let's tackle this problem together.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "heavy-handed",
+      "pos": "",
+      "zh": "放太多；下手太重",
+      "example": "Don't be heavy-handed with the sugar.",
+      "exampleZh": "",
       "source": "bbc"
     }
   ]

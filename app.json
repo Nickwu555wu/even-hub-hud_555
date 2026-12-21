@@ -1,6 +1,6 @@
 {
   "name": "Even HUD 555",
-  "version": "2.8.1",
+  "version": "2.9.0",
   "edition": "202601",
   "min_sdk_version": "0.0.16",
   "package_id": "com.nickwu.hud555",
@@ -20,7 +20,8 @@
         "https://api.rss2json.com",
         "https://api.open-meteo.com",
         "https://translate.googleapis.com",
-        "https://api.mymemory.translated.net"
+        "https://api.mymemory.translated.net",
+        "https://raw.githubusercontent.com"
       ]
     },
     {

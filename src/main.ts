@@ -39,7 +39,7 @@ type AppConfig = {
   randomCount: number;
   twseApiUrl: string;
   newsApiUrl: string;
-  vocabFeedUrl: string; // 公開 JSON 清單 URL (免 token), 空=用內嵌種子+匯入清單
+  vocabFeedUrl: string; // 公開 JSON 清單 URL (免 token), 預設 GitHub vocab-feed.json; 空=用預設
   ttsEnabled: boolean;
   vocabList: Vocab[];
 };
@@ -87,7 +87,7 @@ const DEFAULT_CONFIG: AppConfig = {
   randomCount: 30,
   twseApiUrl: 'https://mis.twse.com.tw/stock/api/getStockInfo.jsp',
   newsApiUrl: 'https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Ftechcrunch.com%2Fcategory%2Fartificial-intelligence%2Ffeed%2F',
-  vocabFeedUrl: '',
+  vocabFeedUrl: 'https://raw.githubusercontent.com/Nickwu555wu/even-hub-hud_555/main/vocab-feed.json',
   ttsEnabled: true,
   vocabList: [...DEFAULT_VOCAB]
 };
@@ -397,7 +397,7 @@ function validateAndSanitizeConfig(raw: any): AppConfig | null {
     randomCount: [30, 40, 50].includes(raw.randomCount) ? raw.randomCount : 30,
     twseApiUrl: typeof raw.twseApiUrl === 'string' && raw.twseApiUrl.startsWith('http') ? raw.twseApiUrl : DEFAULT_CONFIG.twseApiUrl,
     newsApiUrl: typeof raw.newsApiUrl === 'string' && raw.newsApiUrl.startsWith('http') ? raw.newsApiUrl : DEFAULT_CONFIG.newsApiUrl,
-    vocabFeedUrl: typeof raw.vocabFeedUrl === 'string' && (raw.vocabFeedUrl === '' || raw.vocabFeedUrl.startsWith('http')) ? raw.vocabFeedUrl : '',
+    vocabFeedUrl: typeof raw.vocabFeedUrl === 'string' && raw.vocabFeedUrl.startsWith('http') ? raw.vocabFeedUrl : DEFAULT_CONFIG.vocabFeedUrl,
     ttsEnabled: raw.ttsEnabled !== false,
     vocabList: validVocab
   };
@@ -1427,7 +1427,7 @@ function setupUI() {
     bSel.value = '1';
     rSel.value = '30';
     tSel.value = '1';
-    feedInput.value = '';
+    feedInput.value = config.vocabFeedUrl;
     drawRandomList();
     twseInput.value = config.twseApiUrl;
     newsInput.value = config.newsApiUrl;
