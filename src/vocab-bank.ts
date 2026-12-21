@@ -4,7 +4,7 @@
 // 前 1800 字順序同 v2.2.x (A2+B1+B2 頻率排序, 進度不中斷); 1801-4000 為 NGSL A1 實用字+B2/C1 餘字、
 // TSL 全部 1250 字、FEL 去重後 495 字 (NGSL 純功能字與 A1 基礎字已略過, 同先前排序原則)
 // 中文意思校訂日常義項, 全 4000 字皆附英文例句+中文翻譯; 複習以隨機抽 30/40/50 輪播
-import type { Vocab } from './main';
+import type { Vocab } from './config';
 
 // [word, pos, meaning, example, exampleZh]
 const RAW: [string, string, string, string, string][] = [

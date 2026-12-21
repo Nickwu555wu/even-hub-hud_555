@@ -1,6 +1,6 @@
 // 今日優先清單種子 (2026-12-15): 收藏/眼鏡清單 6 字 + 今日 BBC 本集 8 字
 // 每日同步產出同格式 JSON 後, 可經面板「單字清單 JSON URL」自動更新; 抓不到時用這份種子+快取+字庫
-import type { Vocab } from './main';
+import type { Vocab } from './config';
 
 export const SEED_PRIORITY: Vocab[] = [
   { word: 'hot-desking', pos: 'n.', meaning: '彈性座位制', example: 'We use hot-desking in our office.', exampleZh: '我們辦公室用彈性座位制。', source: 'favorite' },
