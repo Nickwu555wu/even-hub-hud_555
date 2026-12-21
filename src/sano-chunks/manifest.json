@@ -1,0 +1,22 @@
+{
+  "g2p-wasm": {
+    "bytes": 346363,
+    "chunks": 1
+  },
+  "g2p-data": {
+    "bytes": 3266545,
+    "chunks": 3
+  },
+  "nano-wasm": {
+    "bytes": 42552,
+    "chunks": 1
+  },
+  "heart-front": {
+    "bytes": 1636848,
+    "chunks": 2
+  },
+  "heart-dec": {
+    "bytes": 2932112,
+    "chunks": 3
+  }
+}
