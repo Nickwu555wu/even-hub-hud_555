@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "word": "Where are you from?",
@@ -48,6 +48,70 @@
       "example": "I work here on a temporary basis.",
       "exampleZh": "",
       "source": "favorite"
+    },
+    {
+      "word": "perk you up",
+      "pos": "phr.",
+      "zh": "讓你振作、更有精神",
+      "example": "A cup of coffee perks me up in the morning.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "boom",
+      "pos": "",
+      "zh": "熱潮、快速成長",
+      "example": "There is a coffee boom in my city.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "Fairtrade",
+      "pos": "",
+      "zh": "公平貿易的",
+      "example": "This shop sells Fairtrade coffee.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "artisanal",
+      "pos": "",
+      "zh": "手工製作的、職人風格的",
+      "example": "I like artisanal bread from the small bakery.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "caffeine hit",
+      "pos": "phr.",
+      "zh": "咖啡因帶來的提神效果",
+      "example": "I need a caffeine hit before work.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "wean somebody off something",
+      "pos": "phr.",
+      "zh": "讓某人慢慢戒掉某樣東西",
+      "example": "I am trying to wean myself off sugar.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "addicted to",
+      "pos": "phr.",
+      "zh": "對……上癮、離不開",
+      "example": "Are you addicted to coffee?",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "microlot",
+      "pos": "",
+      "zh": "小地塊種植的精品咖啡豆",
+      "example": "Microlot coffee often has a special flavour.",
+      "exampleZh": "",
+      "source": "bbc"
     },
     {
       "word": "take a step back",
