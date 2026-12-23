@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
       "word": "Where are you from?",
@@ -48,6 +48,70 @@
       "example": "I work here on a temporary basis.",
       "exampleZh": "",
       "source": "favorite"
+    },
+    {
+      "word": "oodles of",
+      "pos": "phr.",
+      "zh": "大量的（好東西）",
+      "example": "We have oodles of time today.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "procrastination",
+      "pos": "",
+      "zh": "拖延（把該做的事往後推）",
+      "example": "Procrastination makes my work more stressful.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "gratification",
+      "pos": "",
+      "zh": "滿足感、愉悅感",
+      "example": "Finishing the task gave her gratification.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "impulsive",
+      "pos": "",
+      "zh": "衝動的、不經思考就行動的",
+      "example": "He made an impulsive decision.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "put things off",
+      "pos": "phr.",
+      "zh": "把事情往後拖",
+      "example": "Don't put things off until tomorrow.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "without a shadow of a doubt",
+      "pos": "phr.",
+      "zh": "毫無疑問地、百分之百確定",
+      "example": "Without a shadow of a doubt, he is a hard worker.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "under pressure",
+      "pos": "phr.",
+      "zh": "在壓力之下",
+      "example": "I work well under pressure.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "deadline",
+      "pos": "",
+      "zh": "截止期限",
+      "example": "The deadline is Friday.",
+      "exampleZh": "",
+      "source": "bbc"
     },
     {
       "word": "perk you up",
