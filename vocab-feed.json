@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "word": "Where are you from?",
@@ -50,6 +50,78 @@
       "source": "favorite"
     },
     {
+      "word": "work-life balance",
+      "pos": "phr.",
+      "zh": "工作與生活平衡",
+      "example": "I want a better work-life balance.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "burnout",
+      "pos": "",
+      "zh": "倦怠；因工作太累而沒力氣、沒熱情",
+      "example": "Too much overtime can cause burnout.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "win-win",
+      "pos": "",
+      "zh": "雙贏；對大家都好的結果",
+      "example": "Flexible hours are a win-win for us.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "exhausted",
+      "pos": "",
+      "zh": "累壞了；精疲力盡",
+      "example": "I feel exhausted after a long day.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "to be breathing down someone's neck",
+      "pos": "phr.",
+      "zh": "緊盯著某人，檢查他做的每件事",
+      "example": "My boss is breathing down my neck today.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "presenteeism",
+      "pos": "",
+      "zh": "為了表現努力而待太久、或生病還去上班",
+      "example": "Presenteeism does not always mean good work.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "flexible working",
+      "pos": "phr.",
+      "zh": "彈性工作（可選擇工作時間或地點）",
+      "example": "Flexible working helps me rest more.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "under pressure",
+      "pos": "phr.",
+      "zh": "在壓力之下",
+      "example": "I work well under pressure.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "deadline",
+      "pos": "",
+      "zh": "截止期限",
+      "example": "The deadline is Friday.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "oodles of",
       "pos": "phr.",
       "zh": "大量的（好東西）",
@@ -98,38 +170,6 @@
       "source": "bbc"
     },
     {
-      "word": "under pressure",
-      "pos": "phr.",
-      "zh": "在壓力之下",
-      "example": "I work well under pressure.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "deadline",
-      "pos": "",
-      "zh": "截止期限",
-      "example": "The deadline is Friday.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "perk you up",
-      "pos": "phr.",
-      "zh": "讓你振作、更有精神",
-      "example": "A cup of coffee perks me up in the morning.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "boom",
-      "pos": "",
-      "zh": "熱潮、快速成長",
-      "example": "There is a coffee boom in my city.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
       "word": "Fairtrade",
       "pos": "",
       "zh": "公平貿易的",
@@ -142,6 +182,14 @@
       "pos": "",
       "zh": "手工製作的、職人風格的",
       "example": "I like artisanal bread from the small bakery.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "perk you up",
+      "pos": "phr.",
+      "zh": "讓你振作、更有精神",
+      "example": "A cup of coffee perks me up in the morning.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -170,26 +218,18 @@
       "source": "bbc"
     },
     {
+      "word": "boom",
+      "pos": "",
+      "zh": "熱潮、快速成長",
+      "example": "There is a coffee boom in my city.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "microlot",
       "pos": "",
       "zh": "小地塊種植的精品咖啡豆",
       "example": "Microlot coffee often has a special flavour.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "take a step back",
-      "pos": "phr.",
-      "zh": "退一步，冷靜想一想",
-      "example": "Let's take a step back and think.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "look at the bigger picture",
-      "pos": "phr.",
-      "zh": "看整體情況，不只看細節",
-      "example": "Try to look at the bigger picture.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -234,10 +274,26 @@
       "source": "bbc"
     },
     {
+      "word": "take a step back",
+      "pos": "phr.",
+      "zh": "退一步，冷靜想一想",
+      "example": "Let's take a step back and think.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "preserve (food)",
       "pos": "phr.",
       "zh": "保存食物，避免腐壞",
       "example": "Salt can preserve food.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "look at the bigger picture",
+      "pos": "phr.",
+      "zh": "看整體情況，不只看細節",
+      "example": "Try to look at the bigger picture.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -250,10 +306,34 @@
       "source": "bbc"
     },
     {
+      "word": "boost",
+      "pos": "",
+      "zh": "提升、增強",
+      "example": "Exercise can boost my energy.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "sharp",
       "pos": "",
       "zh": "敏銳、反應快",
       "example": "I feel sharp after a good sleep.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "balanced diet",
+      "pos": "phr.",
+      "zh": "均衡飲食",
+      "example": "I try to eat a balanced diet every day.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "go low",
+      "pos": "phr.",
+      "zh": "某樣東西剩很少、攝取太少",
+      "example": "We are going low on rice at home.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -282,26 +362,10 @@
       "source": "bbc"
     },
     {
-      "word": "boost",
-      "pos": "",
-      "zh": "提升、增強",
-      "example": "Exercise can boost my energy.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "balanced diet",
+      "word": "easy win",
       "pos": "phr.",
-      "zh": "均衡飲食",
-      "example": "I try to eat a balanced diet every day.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "go low",
-      "pos": "phr.",
-      "zh": "某樣東西剩很少、攝取太少",
-      "example": "We are going low on rice at home.",
+      "zh": "輕鬆做到、又有好處的事",
+      "example": "Using the stairs is an easy win.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -362,22 +426,6 @@
       "source": "bbc"
     },
     {
-      "word": "easy win",
-      "pos": "phr.",
-      "zh": "輕鬆做到、又有好處的事",
-      "example": "Using the stairs is an easy win.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "you can’t beat that",
-      "pos": "phr.",
-      "zh": "那是最好的，找不到更好的了",
-      "example": "You can’t beat a cup of coffee in the morning.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
       "word": "snowball effect",
       "pos": "phr.",
       "zh": "滾雪球效應",
@@ -426,34 +474,18 @@
       "source": "bbc"
     },
     {
+      "word": "you can’t beat that",
+      "pos": "phr.",
+      "zh": "那是最好的，找不到更好的了",
+      "example": "You can’t beat a cup of coffee in the morning.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "go-to",
       "pos": "",
       "zh": "首選的；每次都靠它的",
       "example": "This is my go-to app for taking notes.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "innovative",
-      "pos": "",
-      "zh": "創新的；新穎原創的",
-      "example": "It was an innovative idea.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "spread like wildfire",
-      "pos": "phr.",
-      "zh": "迅速傳播開來",
-      "example": "The video spread like wildfire online.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "signature",
-      "pos": "",
-      "zh": "招牌的；最具代表性的",
-      "example": "This is the shop's signature drink.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -490,6 +522,14 @@
       "source": "bbc"
     },
     {
+      "word": "innovative",
+      "pos": "",
+      "zh": "創新的；新穎原創的",
+      "example": "It was an innovative idea.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "cuppa",
       "pos": "",
       "zh": "一杯茶（英式口語）",
@@ -498,18 +538,18 @@
       "source": "bbc"
     },
     {
-      "word": "ultimately",
-      "pos": "",
-      "zh": "最後；最終",
-      "example": "Ultimately, we decided to cook at home.",
+      "word": "spread like wildfire",
+      "pos": "phr.",
+      "zh": "迅速傳播開來",
+      "example": "The video spread like wildfire online.",
       "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "a pain",
-      "pos": "phr.",
-      "zh": "很麻煩的事",
-      "example": "Chopping onions can be a pain.",
+      "word": "signature",
+      "pos": "",
+      "zh": "招牌的；最具代表性的",
+      "example": "This is the shop's signature drink.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -518,6 +558,14 @@
       "pos": "",
       "zh": "負擔得起",
       "example": "I can't afford to eat out every day.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "ultimately",
+      "pos": "",
+      "zh": "最後；最終",
+      "example": "Ultimately, we decided to cook at home.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -558,6 +606,14 @@
       "pos": "",
       "zh": "放太多；下手太重",
       "example": "Don't be heavy-handed with the sugar.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "a pain",
+      "pos": "phr.",
+      "zh": "很麻煩的事",
+      "example": "Chopping onions can be a pain.",
       "exampleZh": "",
       "source": "bbc"
     }
