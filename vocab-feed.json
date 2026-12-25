@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "word": "Where are you from?",
@@ -48,6 +48,70 @@
       "example": "I work here on a temporary basis.",
       "exampleZh": "",
       "source": "favorite"
+    },
+    {
+      "word": "take regular breaks",
+      "pos": "phr.",
+      "zh": "定時休息",
+      "example": "Remember to take regular breaks at work.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "stay fit",
+      "pos": "phr.",
+      "zh": "保持健康；維持體能",
+      "example": "I walk every day to stay fit.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "drive (someone) towards",
+      "pos": "phr.",
+      "zh": "迫使某人走向或接受某種情況",
+      "example": "Society is driving us towards sitting more.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "swim against the tide",
+      "pos": "phr.",
+      "zh": "逆流而行；不跟著大眾走",
+      "example": "Standing at work feels like swimming against the tide.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "geared around",
+      "pos": "phr.",
+      "zh": "圍繞著…安排；以…為中心",
+      "example": "Everything is geared around sitting.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "blood circulation",
+      "pos": "phr.",
+      "zh": "血液循環",
+      "example": "Walking helps your blood circulation.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "this/so much",
+      "pos": "phr.",
+      "zh": "這麼多；如此大量的",
+      "example": "Our bodies weren't designed to sit this much.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "engineer (something) out",
+      "pos": "phr.",
+      "zh": "設計到不再需要；淘汰掉",
+      "example": "Modern life has engineered out the need to move.",
+      "exampleZh": "",
+      "source": "bbc"
     },
     {
       "word": "work-life balance",
