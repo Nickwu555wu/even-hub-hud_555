@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
       "word": "Where are you from?",
@@ -50,18 +50,66 @@
       "source": "favorite"
     },
     {
-      "word": "hack",
+      "word": "hobby",
       "pos": "",
-      "zh": "好方法；實用小技巧",
-      "example": "This is a simple hack for busy mornings.",
+      "zh": "興趣；閒暇時為了樂趣做的活動",
+      "example": "Cooking is my hobby.",
       "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "fibermaxxing",
+      "word": "a dog's dinner",
+      "pos": "phr.",
+      "zh": "一團糟；做得很差的東西",
+      "example": "The food looked like a dog's dinner.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "takeaway",
       "pos": "",
-      "zh": "刻意大量攝取纖維的社群趨勢",
-      "example": "Fibermaxxing is popular on social media.",
+      "zh": "外帶食物",
+      "example": "We had a takeaway last night.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "dark kitchen",
+      "pos": "phr.",
+      "zh": "只做外送、沒有座位的廚房",
+      "example": "The food comes from a dark kitchen.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "shaper",
+      "pos": "",
+      "zh": "對發展有重大影響的事物",
+      "example": "Phones are a shaper of modern life.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "underlying trend",
+      "pos": "phr.",
+      "zh": "潛在趨勢",
+      "example": "Working from home is an underlying trend.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "travel well",
+      "pos": "phr.",
+      "zh": "運送途中不易損壞或變質",
+      "example": "This soup does not travel well.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "virtual",
+      "pos": "",
+      "zh": "虛擬的；由電腦創造、看起來像真的一樣",
+      "example": "This is a virtual restaurant.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -114,6 +162,22 @@
       "source": "bbc"
     },
     {
+      "word": "hack",
+      "pos": "",
+      "zh": "好方法；實用小技巧",
+      "example": "This is a simple hack for busy mornings.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "fibermaxxing",
+      "pos": "",
+      "zh": "刻意大量攝取纖維的社群趨勢",
+      "example": "Fibermaxxing is popular on social media.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "drift away",
       "pos": "phr.",
       "zh": "慢慢疏遠，直到關係斷掉",
@@ -154,6 +218,14 @@
       "source": "bbc"
     },
     {
+      "word": "outgoing",
+      "pos": "",
+      "zh": "外向的；喜歡認識和跟人聊天",
+      "example": "She is outgoing and talks to everyone.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "times are tough",
       "pos": "phr.",
       "zh": "日子難過；處於困境或經濟困難的時期",
@@ -166,14 +238,6 @@
       "pos": "phr.",
       "zh": "雙面刃；有好處也有壞處的事",
       "example": "Working from home is a double-edged sword.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "close friends",
-      "pos": "phr.",
-      "zh": "親近的朋友；知心朋友",
-      "example": "I have two close friends from university.",
       "exampleZh": "",
       "source": "bbc"
     },
