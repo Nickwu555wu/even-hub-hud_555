@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
       "word": "Where are you from?",
@@ -50,26 +50,66 @@
       "source": "favorite"
     },
     {
-      "word": "appetite control",
+      "word": "insomniac",
+      "pos": "",
+      "zh": "失眠的人；不容易入睡的人",
+      "example": "He is an insomniac and often wakes up at night.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "sleep deprived",
       "pos": "phr.",
-      "zh": "食慾控制",
-      "example": "Good sleep helps my appetite control.",
+      "zh": "睡眠不足的",
+      "example": "I feel sleep deprived after a busy week.",
       "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "spike",
+      "word": "regret",
       "pos": "",
-      "zh": "突然上升；飆升",
-      "example": "My blood sugar can spike after a sweet drink.",
+      "zh": "後悔；遺憾",
+      "example": "I regret buying this jacket.",
       "exampleZh": "",
       "source": "bbc"
     },
     {
-      "word": "pauper",
+      "word": "purchase",
       "pos": "",
-      "zh": "窮人（舊式說法）",
-      "example": "The old story is about a pauper.",
+      "zh": "購買；買下的東西",
+      "example": "This was an expensive purchase.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "tempting",
+      "pos": "",
+      "zh": "誘人的；讓人忍不住的",
+      "example": "That cake looks very tempting.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "resist the urge",
+      "pos": "phr.",
+      "zh": "抵抗衝動；忍住想做某事的念頭",
+      "example": "Try to resist the urge to buy it now.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "get sucked into something",
+      "pos": "phr.",
+      "zh": "被捲入某事，停不下來",
+      "example": "I got sucked into online shopping last night.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "feel-good factor",
+      "pos": "phr.",
+      "zh": "讓人感覺良好的因素",
+      "example": "Music has a strong feel-good factor for me.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -82,10 +122,26 @@
       "source": "bbc"
     },
     {
+      "word": "spike",
+      "pos": "",
+      "zh": "突然上升；飆升",
+      "example": "My blood sugar can spike after a sweet drink.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "lean",
       "pos": "",
       "zh": "精瘦的；不胖的",
       "example": "He stays lean because he walks a lot.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "appetite control",
+      "pos": "phr.",
+      "zh": "食慾控制",
+      "example": "Good sleep helps my appetite control.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -118,6 +174,30 @@
       "pos": "",
       "zh": "跳過；不做或不吃",
       "example": "I sometimes skip breakfast when I am busy.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "pauper",
+      "pos": "",
+      "zh": "窮人（舊式說法）",
+      "example": "The old story is about a pauper.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "hobby",
+      "pos": "",
+      "zh": "興趣；閒暇時為了樂趣做的活動",
+      "example": "Cooking is my hobby.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "a dog's dinner",
+      "pos": "phr.",
+      "zh": "一團糟；做得很差的東西",
+      "example": "The food looked like a dog's dinner.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -162,42 +242,10 @@
       "source": "bbc"
     },
     {
-      "word": "hobby",
-      "pos": "",
-      "zh": "興趣；閒暇時為了樂趣做的活動",
-      "example": "Cooking is my hobby.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
       "word": "virtual",
       "pos": "",
       "zh": "虛擬的；由電腦創造、看起來像真的一樣",
       "example": "This is a virtual restaurant.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "a dog's dinner",
-      "pos": "phr.",
-      "zh": "一團糟；做得很差的東西",
-      "example": "The food looked like a dog's dinner.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "hack",
-      "pos": "",
-      "zh": "好方法；實用小技巧",
-      "example": "This is a simple hack for busy mornings.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "fibermaxxing",
-      "pos": "",
-      "zh": "刻意大量攝取纖維的社群趨勢",
-      "example": "Fibermaxxing is popular on social media.",
       "exampleZh": "",
       "source": "bbc"
     },
@@ -250,6 +298,22 @@
       "source": "bbc"
     },
     {
+      "word": "hack",
+      "pos": "",
+      "zh": "好方法；實用小技巧",
+      "example": "This is a simple hack for busy mornings.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
+      "word": "fibermaxxing",
+      "pos": "",
+      "zh": "刻意大量攝取纖維的社群趨勢",
+      "example": "Fibermaxxing is popular on social media.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "drift away",
       "pos": "phr.",
       "zh": "慢慢疏遠，直到關係斷掉",
@@ -290,6 +354,14 @@
       "source": "bbc"
     },
     {
+      "word": "outgoing",
+      "pos": "",
+      "zh": "外向的；喜歡認識和跟人聊天",
+      "example": "She is outgoing and talks to everyone.",
+      "exampleZh": "",
+      "source": "bbc"
+    },
+    {
       "word": "times are tough",
       "pos": "phr.",
       "zh": "日子難過；處於困境或經濟困難的時期",
@@ -302,14 +374,6 @@
       "pos": "phr.",
       "zh": "雙面刃；有好處也有壞處的事",
       "example": "Working from home is a double-edged sword.",
-      "exampleZh": "",
-      "source": "bbc"
-    },
-    {
-      "word": "close friends",
-      "pos": "phr.",
-      "zh": "親近的朋友；知心朋友",
-      "example": "I have two close friends from university.",
       "exampleZh": "",
       "source": "bbc"
     },
